@@ -117,6 +117,8 @@ https://freem3u.xyz/api/live/play.m3u8?vid=20
 https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
 #EXTINF:-1 tvg-id="VietnamToday.vn@HD" tvg-name="Vietnam Today" tvg-logo="https://i.imgur.com/xW9rY7s.png" group-title="Quốc gia",Vietnam Today
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
+#EXTINF:-1 tvg-id="AnGiangTV1.vn@SD" tvg-name="An Giang TV 1" tvg-logo="https://i.imgur.com/mgp6RAU.png" group-title="Địa phương",An Giang TV 1
+https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
 #EXTINF:-1 tvg-id="BinhThuanTV.vn@SD" tvg-name="Binh Thuan TV" tvg-logo="" group-title="Địa phương",Binh Thuan TV
 https://dethich.pw/lamdong2/index.m3u8
 #EXTINF:-1 tvg-id="CaMauTV.vn@SD" tvg-name="Ca Mau TV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau%20HD/CTV%20-%20Truy%E1%BB%81n%20h%C3%ACnh%20C%C3%A0%20Mau.png" group-title="Địa phương",Ca Mau TV
