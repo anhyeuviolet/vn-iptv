@@ -159,6 +159,8 @@ https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
 https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
 #EXTINF:-1 tvg-id="HanoiTV1.vn@SD" tvg-name="HanoiTV1" tvg-logo="https://i.imgur.com/Je3K25E.png" group-title="Địa phương",HanoiTV1
 https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
+#EXTINF:-1 tvg-id="HiTV.vn@SD" tvg-name="HiTV" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Logo%20kh%C3%A1c/HiTV.png" group-title="Địa phương",HiTV
+https://freem3u.xyz/api/live/play.m3u8?vid=32
 #EXTINF:-1 tvg-id="HungYenTV.vn@SD" tvg-name="Hung Yen TV" tvg-logo="https://i.imgur.com/TH1DWdm.png" group-title="Địa phương",Hung Yen TV
 https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
 #EXTINF:-1 tvg-id="LangSonTV.vn@SD" tvg-name="Lang Son TV" tvg-logo="https://i.imgur.com/Sj7EjYT.png" group-title="Địa phương",Lang Son TV
@@ -185,7 +187,7 @@ https://dethich.pw/thvl3/index.m3u8
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-id="VinhLongTV5.vn@SD" tvg-name="Vinh Long TV 5" tvg-logo="https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/Truy%E1%BB%81n%20h%C3%ACnh%20V%C4%A9nh%20Long%205%20HD.png" group-title="Địa phương",Vinh Long TV 5
 https://freem3u.xyz/api/live/play.m3u8?vid=91
-#EXTINF:-1 tvg-id="YouTV.vn@SD" tvg-name="You TV" tvg-logo="https://i.imgur.com/H8is0Qt.png" group-title="Địa phương",You TV
+#EXTINF:-1 tvg-id="YouTV.vn@SD" tvg-name="YouTV" tvg-logo="https://i.imgur.com/H8is0Qt.png" group-title="Địa phương",YouTV
 https://freem3u.xyz/api/live/play.m3u8?vid=31
 #EXTINF:-1 tvg-id="CartoonNetworkAsia.sg@Vietnam" tvg-name="Cartoon Network Asia Vietnam" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation",Cartoon Network Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
